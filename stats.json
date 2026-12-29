@@ -1,14 +1,14 @@
 {
   "turbo": {
     "ollama": 0,
-    "hf": 886,
-    "total": 886
+    "hf": 879,
+    "total": 879
   },
   "nano": {
     "ollama": 0,
-    "hf": 888,
-    "total": 888
+    "hf": 881,
+    "total": 881
   },
-  "total": 1774,
-  "updated": "2026-12-28T06:06:00Z"
+  "total": 1760,
+  "updated": "2026-12-29T06:04:30Z"
 }
